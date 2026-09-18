@@ -4,7 +4,7 @@ Six categories, one workflow each, and one check per tool. A check name says the
 category on the left and the tool on the right, so a red cross tells you what
 failed before you open anything.
 
-## 1. SAST — reading the source
+## 1. SAST: reading the source
 
 **CodeQL** and **SonarCloud**, deliberately both.
 
@@ -20,7 +20,7 @@ under `scripts/` that CodeQL does not cover.
 in this repository so far lived in a workflow, a shell script or a Python script.
 Scanning `src` alone would have hidden all of them.
 
-## 2. SCA — the dependencies
+## 2. SCA: the dependencies
 
 **Trivy** and **dependency-review**, which answer different questions.
 
@@ -34,7 +34,7 @@ existed.
 
 Dependabot sits behind both, with grouped updates and security updates enabled.
 
-## 3. Secrets — the diff and the history
+## 3. Secrets: the diff and the history
 
 **gitleaks** over the full history, **Trivy** in `secret` mode over the working
 tree, and GitHub's own secret scanning with push protection.
@@ -55,7 +55,7 @@ it never took. They were removed rather than left to rot.
 The IaC half lives in the infrastructure repository, where **Trivy** runs in
 `config` mode over the Terraform, alongside **tflint**.
 
-## 5. DAST — the running site
+## 5. DAST: the running site
 
 **OWASP ZAP**, baseline scan, against the deployed nonprod site.
 
@@ -79,7 +79,7 @@ I know about are there", read as "the headers are there". The gate is a script
 that reads `globalHeaders` out of the configuration and asks for exactly those on
 a real request, so adding a header extends the check for free.
 
-## 6. Accessibility — not security, same shape
+## 6. Accessibility: not security, same shape
 
 **axe-core** against the built site, served locally.
 

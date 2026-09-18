@@ -5,15 +5,15 @@ to Azure Static Web Apps.
 
 ## Pages
 
-- **[Security pipeline](Security-pipeline)** — the six scanning categories, the
+- **[Security pipeline](Security-pipeline)**: the six scanning categories, the
   tool chosen for each, and the reasoning.
-- **[Pipeline reference](Pipeline-reference)** — every workflow, what triggers
+- **[Pipeline reference](Pipeline-reference)**: every workflow, what triggers
   it, and the check it produces.
-- **[Deployment](Deployment)** — OIDC, tag-based discovery, the Key Vault door,
+- **[Deployment](Deployment)**: OIDC, tag-based discovery, the Key Vault door,
   and what is checked after the upload.
-- **[Decisions](Decisions)** — the choices that are not obvious from reading the
+- **[Decisions](Decisions)**: the choices that are not obvious from reading the
   code, and what they cost.
-- **[Troubleshooting](Troubleshooting)** — failures this repository has actually
+- **[Troubleshooting](Troubleshooting)**: failures this repository has actually
   had, most of them silent.
 
 ## The pipeline at a glance
